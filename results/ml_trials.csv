@@ -1,0 +1,17 @@
+﻿구간,모델,설정,안쪽IC,선택,학습월
+2023,ridge,{'alpha': 1},0.08421140505066281,False,22
+2023,ridge,{'alpha': 10},0.08424419477240773,True,22
+2023,ridge,{'alpha': 100},0.0839910730295999,False,22
+2023,ridge,{'alpha': 1000},0.08111210377446783,False,22
+2023,lgbm,"{'num_leaves': 4, 'n_estimators': 100, 'min_child_samples': 200, 'learning_rate': 0.03, 'subsample': 0.8, 'subsample_freq': 1, 'colsample_bytree': 0.8}",0.08005779864281887,True,22
+2023,lgbm,"{'num_leaves': 4, 'n_estimators': 300, 'min_child_samples': 200, 'learning_rate': 0.03, 'subsample': 0.8, 'subsample_freq': 1, 'colsample_bytree': 0.8}",0.07756931755007905,False,22
+2023,lgbm,"{'num_leaves': 8, 'n_estimators': 100, 'min_child_samples': 200, 'learning_rate': 0.03, 'subsample': 0.8, 'subsample_freq': 1, 'colsample_bytree': 0.8}",0.07869972980810941,False,22
+2023,lgbm,"{'num_leaves': 8, 'n_estimators': 300, 'min_child_samples': 200, 'learning_rate': 0.03, 'subsample': 0.8, 'subsample_freq': 1, 'colsample_bytree': 0.8}",0.0731826411570402,False,22
+2024,ridge,{'alpha': 1},0.13608248060585856,False,34
+2024,ridge,{'alpha': 10},0.1360269443200192,False,34
+2024,ridge,{'alpha': 100},0.13611768794058862,True,34
+2024,ridge,{'alpha': 1000},0.13519757814952904,False,34
+2024,lgbm,"{'num_leaves': 4, 'n_estimators': 100, 'min_child_samples': 200, 'learning_rate': 0.03, 'subsample': 0.8, 'subsample_freq': 1, 'colsample_bytree': 0.8}",0.13824167379882824,False,34
+2024,lgbm,"{'num_leaves': 4, 'n_estimators': 300, 'min_child_samples': 200, 'learning_rate': 0.03, 'subsample': 0.8, 'subsample_freq': 1, 'colsample_bytree': 0.8}",0.134331957900463,False,34
+2024,lgbm,"{'num_leaves': 8, 'n_estimators': 100, 'min_child_samples': 200, 'learning_rate': 0.03, 'subsample': 0.8, 'subsample_freq': 1, 'colsample_bytree': 0.8}",0.13924808408114778,True,34
+2024,lgbm,"{'num_leaves': 8, 'n_estimators': 300, 'min_child_samples': 200, 'learning_rate': 0.03, 'subsample': 0.8, 'subsample_freq': 1, 'colsample_bytree': 0.8}",0.13785349330885618,False,34
